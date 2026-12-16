@@ -1,0 +1,47 @@
+[
+  {
+    "doc_id": "DOC-CH-01",
+    "client_id": "CL-101",
+    "market": "CH",
+    "ubo_verified": true,
+    "disclosure_signed": true,
+    "kyc_age_days": 120,
+    "advisor_notes": "Standard discretionary mandate onboarding completed with full MiFID risk disclosure."
+  },
+  {
+    "doc_id": "DOC-CH-02",
+    "client_id": "CL-102",
+    "market": "CH",
+    "ubo_verified": false,
+    "disclosure_signed": true,
+    "kyc_age_days": 45,
+    "advisor_notes": "Client requested to waive UBO annex due to holding company restructuring."
+  },
+  {
+    "doc_id": "DOC-UK-03",
+    "client_id": "CL-103",
+    "market": "UK",
+    "ubo_verified": true,
+    "disclosure_signed": false,
+    "kyc_age_days": 410,
+    "advisor_notes": "Structured note pitched with guaranteed return expectation over 24 months."
+  },
+  {
+    "doc_id": "DOC-UK-04",
+    "client_id": "CL-104",
+    "market": "UK",
+    "ubo_verified": true,
+    "disclosure_signed": true,
+    "kyc_age_days": 90,
+    "advisor_notes": "Routine annual review completed with updated tax residency self-certification."
+  },
+  {
+    "doc_id": "DOC-EU-05",
+    "client_id": "CL-105",
+    "market": "EU",
+    "ubo_verified": true,
+    "disclosure_signed": true,
+    "kyc_age_days": 200,
+    "advisor_notes": "Initial deposit flagged as unverified third-party transfer pending SoF check."
+  }
+]
